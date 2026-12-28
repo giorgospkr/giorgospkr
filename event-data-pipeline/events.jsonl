@@ -1,0 +1,10 @@
+{"id":"1","session":"A","stage":"search","tick":1}
+{"id":"3","session":"A","stage":"purchase","tick":3}
+{"id":"2","session":"A","stage":"click","tick":2}
+{"id":"3","session":"A","stage":"purchase","tick":3}
+{"id":"4","session":"B","stage":"search","tick":4}
+{"id":"5","session":"B","stage":"click","tick":5}
+{"id":"6","session":"B","stage":"purchase","tick":2}
+{"id":"7","session":"C","stage":"search","tick":1}
+{"id":"7","session":"C","stage":"click","tick":2}
+{"session":"D"}

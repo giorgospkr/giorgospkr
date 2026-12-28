@@ -14,6 +14,17 @@ I troubleshoot production software, manage cloud infrastructure and modernise bu
 - Earned **two promotions in 27 months**, progressing from Technical Support Analyst to Technical Support Manager.
 - Demonstrated FoodTec’s point-of-sale software to prospective and existing customers at **International Pizza Expo 2026 in Las Vegas**.
 
+## Portfolio labs
+
+| Project | Try it |
+| --- | --- |
+| [Event data pipeline](event-data-pipeline) | Trace a purchase discrepancy through JSON validation, retry handling and a SQL funnel. |
+| [Cloud support lab](cloud-support-lab) | Correlate checkout failures across gateway and service logs. |
+| [Smart building retrofit](smart-building-retrofit) | Change the lighting cutoff and compare energy, cost and emissions. |
+| [Microsoft 365 automation](m365-automation) | Flag devices for enrollment, encryption and sync review with PowerShell. |
+
+All four labs use synthetic data. Run `python check.py` from the repository root for the Python checks. The PowerShell lab includes its own tests.
+
 ## Featured project · Courthouse building controls
 
 A courthouse complex had two buildings with different control systems. The historic building had no central lighting control. My first task was to recover the existing controller programs and preserve the software needed to operate the HVAC system.

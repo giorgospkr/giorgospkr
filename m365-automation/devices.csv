@@ -1,0 +1,7 @@
+DeviceId,Enabled,Managed,Encrypted,DaysSinceSync
+demo01,true,true,true,1
+demo02,true,false,unknown,12
+demo03,true,true,false,31
+demo04,false,true,false,90
+demo05,true,true,unknown,
+demo06,true,true,true,30

@@ -1,0 +1,7 @@
+{"source":"gateway","id":"r1","status":200,"ms":88}
+{"source":"gateway","id":"r2","status":504,"ms":5001}
+{"source":"orders","id":"r2","error":"database pool wait timeout"}
+{"source":"gateway","id":"r3","status":422,"ms":23}
+{"source":"orders","id":"r4","error":"database pool wait timeout"}
+{"source":"gateway","id":"r4","status":504,"ms":5002}
+{"source":"gateway","id":"r5","status":502,"ms":150}

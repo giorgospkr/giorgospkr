@@ -1,0 +1,21 @@
+# Example automation list for a simulated, non-critical light.
+- alias: Demo room evening shutdown
+  triggers:
+    - trigger: time
+      at: "19:00:00"
+    - trigger: state
+      entity_id: binary_sensor.demo_occupied
+      to: "off"
+      for: "00:10:00"
+  conditions:
+    - condition: time
+      after: "18:59:59"
+      before: "22:00:00"
+      weekday: [mon, tue, wed, thu, fri]
+    - condition: state
+      entity_id: binary_sensor.demo_occupied
+      state: "off"
+  actions:
+    - action: light.turn_off
+      target:
+        entity_id: light.demo_room
