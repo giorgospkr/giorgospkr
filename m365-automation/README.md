@@ -1,4 +1,4 @@
-# Microsoft 365 · device review queue
+# Device compliance check (PowerShell)
 
 Prioritise follow-up before an Intune rollout. Run in PowerShell 7 from this folder.
 
@@ -16,4 +16,4 @@ The [sample inventory](devices.csv) uses fictional IDs and normalized text flags
 | demo05 | Verify unknown encryption and missing sync date |
 
 Disabled records are skipped. Exactly 30 days is within the default limit. Missing or duplicate IDs stop the audit. Review current device state before any remediation.
-PowerShell tests are included for local execution. They have not yet been run in PowerShell.
+Tests pass in PowerShell 7.4.6.

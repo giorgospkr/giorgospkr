@@ -1,5 +1,7 @@
 # Smart building retrofit · lighting simulator
 
+![Lighting dashboard showing 30 kWh saved in a synthetic week with a 19:00 cutoff](dashboard.webp)
+
 Run `python model.py` with Python 3.10+ and open the generated **dashboard.html** locally. Move the cutoff from 19:00 to 22:00. Weekly savings should drop from 30 kWh to zero. At 16:00 the model preserves occupied hours.
 
 The simulated weekday baseline runs 07:00–22:00. A seeded generator models occupancy from 08:00 to 18:00. Each active hour consumes 2 kWh. The model assumes perfect occupancy sensing and ignores standby power.
