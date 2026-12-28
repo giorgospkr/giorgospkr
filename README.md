@@ -1,11 +1,18 @@
 # Georgios Ntoulas
 
-**Senior IT Engineer · Trikala, Greece**  
+**Senior IT Engineer | Solutions Engineering | Application Support & Systems Integration**
+
+Trikala, Greece · [LinkedIn](https://www.linkedin.com/in/george-ntoulas/)  
 BEng in Sustainable Solutions Engineering · LAB University of Applied Sciences, Finland
 
 I troubleshoot production software, manage cloud infrastructure and modernise building controls. I’m particularly interested in how to connect older equipment to modern systems while keeping the parts that still work.
 
-At **International Pizza Expo 2026 in Las Vegas**, I gave live demonstrations of FoodTec’s point-of-sale software and presented new technology to prospective and existing customers over all three days of the event.
+## Highlights at FoodTec Solutions
+
+- Led a **14-person technical support team** that maintained **95%+ SLA compliance**.
+- Handled **11,000+ support tickets**, including payment and ordering issues.
+- Earned **two promotions in 27 months**, progressing from Technical Support Analyst to Technical Support Manager.
+- Demonstrated FoodTec’s point-of-sale software to prospective and existing customers at **International Pizza Expo 2026 in Las Vegas**.
 
 ## Featured project · Courthouse building controls
 
@@ -25,4 +32,4 @@ Recorded lighting consumption was **25.3% lower** in the comparison period after
 | Cloud and infrastructure | Managing Microsoft 365, Entra ID and Intune environments and troubleshooting Windows, Linux and AWS workloads |
 | Building automation | Integrating lighting and HVAC controls using KNX, LonWorks, TAC Vista and Home Assistant |
 
-I’ve also led a 14-person technical support team, combining incident management with hands-on troubleshooting and training.
+**Languages** · Greek (native) · English (fluent) · German (B2)
