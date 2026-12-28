@@ -5,6 +5,8 @@ BEng in Sustainable Solutions Engineering · LAB University of Applied Sciences,
 
 I troubleshoot production software, manage cloud infrastructure and modernise building controls. I’m particularly interested in how to connect older equipment to modern systems while keeping the parts that still work.
 
+At **International Pizza Expo 2026 in Las Vegas**, I gave live demonstrations of FoodTec’s point-of-sale software and presented new technology to prospective and existing customers over all three days of the event.
+
 ## Featured project · Courthouse building controls
 
 A courthouse complex had two buildings with different control systems. The historic building had no central lighting control. My first task was to recover the existing controller programs and preserve the software needed to operate the HVAC system.
